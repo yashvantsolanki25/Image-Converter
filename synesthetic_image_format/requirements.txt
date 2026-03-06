@@ -1,0 +1,19 @@
+# Synesthetic Image Format Requirements
+
+# Core
+numpy>=1.25.0
+Pillow>=10.0.0
+
+# GUI
+PyQt6>=6.9.0
+
+# Machine Learning (optional for advanced features)
+scikit-learn>=1.3.0
+
+# Color analysis
+colorsys  # Built-in
+
+# Future additions (commented out for now)
+# ultralytics>=8.0.0  # For YOLO object detection
+# torch>=2.1.0  # For deep learning models
+# transformers>=4.30.0  # For CLIP image understanding
