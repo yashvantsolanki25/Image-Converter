@@ -1,0 +1,31 @@
+{
+  "subject": "makeing",
+  "timestamp": 1772829609.9341407,
+  "query": "makeing creation",
+  "total_sources": 8,
+  "sources_by_type": {
+    "web": 5,
+    "wikipedia": 3
+  },
+  "official_sources": [
+    {
+      "title": "Make",
+      "url": "https://en.wikipedia.org/wiki/Make",
+      "source": "wikipedia"
+    },
+    {
+      "title": "How to Make a Killing",
+      "url": "https://en.wikipedia.org/wiki/How_to_Make_a_Killing",
+      "source": "wikipedia"
+    },
+    {
+      "title": "Makal",
+      "url": "https://en.wikipedia.org/wiki/Makal",
+      "source": "wikipedia"
+    }
+  ],
+  "images_count": 1,
+  "audio_count": 1,
+  "storage_path": "user_data/makeing_1772829609",
+  "sif_files": []
+}

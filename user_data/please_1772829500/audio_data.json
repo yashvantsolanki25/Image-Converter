@@ -1,0 +1,108 @@
+[
+  {
+    "image_index": 0,
+    "description": "Audio generated for please. Base frequency: 356.9 Hz. Emotion: passionate. Mood: dark_moody. Generated from 5 image areas with unique frequencies per area.",
+    "audio_file": "user_data/audio/audio_please_1772829500.wav",
+    "duration": 3.0,
+    "format": "wav",
+    "sound_profile": {
+      "base_frequency": 356.8627450980392,
+      "harmonics": [
+        356.8627450980392,
+        478.4313725490196,
+        1035.2941176470588,
+        356.8627450980392,
+        478.4313725490196,
+        1035.2941176470588,
+        356.8627450980392,
+        478.4313725490196,
+        1035.2941176470588,
+        356.8627450980392,
+        478.4313725490196,
+        1035.2941176470588,
+        356.8627450980392,
+        478.4313725490196,
+        1035.2941176470588
+      ],
+      "areas": [
+        {
+          "area": "top_left",
+          "frequencies": [
+            356.8627450980392,
+            478.4313725490196,
+            1035.2941176470588
+          ],
+          "volume": 0.39215686274509803,
+          "texture": "rough",
+          "color": [
+            200,
+            50,
+            50
+          ]
+        },
+        {
+          "area": "top_right",
+          "frequencies": [
+            356.8627450980392,
+            478.4313725490196,
+            1035.2941176470588
+          ],
+          "volume": 0.39215686274509803,
+          "texture": "rough",
+          "color": [
+            200,
+            50,
+            50
+          ]
+        },
+        {
+          "area": "bottom_left",
+          "frequencies": [
+            356.8627450980392,
+            478.4313725490196,
+            1035.2941176470588
+          ],
+          "volume": 0.39215686274509803,
+          "texture": "rough",
+          "color": [
+            200,
+            50,
+            50
+          ]
+        },
+        {
+          "area": "bottom_right",
+          "frequencies": [
+            356.8627450980392,
+            478.4313725490196,
+            1035.2941176470588
+          ],
+          "volume": 0.39215686274509803,
+          "texture": "rough",
+          "color": [
+            200,
+            50,
+            50
+          ]
+        },
+        {
+          "area": "center",
+          "frequencies": [
+            356.8627450980392,
+            478.4313725490196,
+            1035.2941176470588
+          ],
+          "volume": 0.39215686274509803,
+          "texture": "rough",
+          "color": [
+            200,
+            50,
+            50
+          ]
+        }
+      ],
+      "overall_emotion": "passionate",
+      "mood": "dark_moody"
+    }
+  }
+]

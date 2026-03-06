@@ -3,18 +3,21 @@
 import sys
 import os
 
-# Add parent directory to path
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# Add current directory to path for proper imports
+current_dir = os.path.dirname(os.path.abspath(__file__))
+parent_dir = os.path.dirname(current_dir)
+sys.path.insert(0, parent_dir)
 
 from PyQt6 import QtWidgets
-from src.ui.main_window import MainWindow
-from src.ui.modern_theme import apply_theme
-from src.modules import (
+from ui.main_window import MainWindow
+from ui.modern_theme import apply_theme
+from modules import (
     QuantumKnowledgeBase, 
     NeuralVisionEngine, 
     AdaptiveLearningCore,
     LanguageIntelligence,
-    IntelligentAgent
+    IntelligentAgent,
+    QAEngine
 )
 
 
@@ -40,11 +43,19 @@ def main():
         learning_core
     )
     
+    # Create Q&A engine
+    qa_engine = QAEngine(
+        language_ai,
+        knowledge_base,
+        intelligent_agent
+    )
+    
     print("  ✅ Quantum Knowledge Base")
     print("  ✅ Neural Vision Engine")
     print("  ✅ Adaptive Learning Core")
     print("  ✅ Language Intelligence")
     print("  ✅ Intelligent Agent")
+    print("  ✅ Q&A Engine")
     
     # Create main window
     win = MainWindow()
@@ -55,6 +66,7 @@ def main():
     win.learning_core = learning_core
     win.language_ai = language_ai
     win.intelligent_agent = intelligent_agent
+    win.qa_engine = qa_engine
     
     print("  ✅ UI Ready")
     print("🎉 ImageStudioPro Ultimate AI Ready!\n")

@@ -17,16 +17,35 @@ from PyQt6.QtCore import Qt, QTimer
 import requests
 import time
 
-from ..core import ImageDocument, Layer
+# Use absolute imports
+try:
+    from core import ImageDocument, Layer
+except ImportError:
+    # Fallback for when running from different directory
+    import sys
+    import os
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from core import ImageDocument, Layer
+
 from PIL import Image
 import numpy as np
 import os
 import json
-from ..ml.advanced_ai_assistant import AdvancedAIAssistant
-from ..ml.consciousness_engine import ConsciousnessEngine
-from ..ml.autonomous_rd import AutonomousRD
-from ..ui.modern_theme import theme, apply_theme, get_available_themes, AnimationEngine
-from ..core.master_integration import master_system
+
+try:
+    from ml.advanced_ai_assistant import AdvancedAIAssistant
+    from ml.consciousness_engine import ConsciousnessEngine
+    from ml.autonomous_rd import AutonomousRD
+    from ui.modern_theme import theme, apply_theme, get_available_themes, AnimationEngine
+    from core.master_integration import master_system
+except ImportError:
+    # These are optional legacy modules
+    AdvancedAIAssistant = None
+    ConsciousnessEngine = None
+    AutonomousRD = None
+    master_system = None
+    theme = None
+    AnimationEngine = None
 
 
 class MainWindow(QMainWindow):
@@ -149,6 +168,12 @@ class MainWindow(QMainWindow):
         
         # NEW: Master System menu
         system_menu = menubar.addMenu("&System")
+        
+        qa_act = QAction("💬 Ask Me Anything (Q&A)", self)
+        qa_act.triggered.connect(self.open_qa_dialog)
+        system_menu.addAction(qa_act)
+        
+        system_menu.addSeparator()
         
         intelligent_request_act = QAction("🤖 &Intelligent Request", self)
         intelligent_request_act.triggered.connect(self.intelligent_request)
@@ -603,6 +628,21 @@ class MainWindow(QMainWindow):
             QMessageBox.information(self, "Web Search Results", results)
     
     # NEW METHODS for Master System Integration
+    
+    def open_qa_dialog(self):
+        """Open Q&A dialog for asking questions"""
+        if not hasattr(self, 'qa_engine'):
+            QMessageBox.warning(self, "Warning", "Q&A Engine not available")
+            return
+        
+        try:
+            from .qa_dialog import QADialog
+            dialog = QADialog(self.qa_engine, self)
+            dialog.exec()
+        except Exception as e:
+            QMessageBox.critical(self, "Error", f"Failed to open Q&A dialog:\n{e}")
+            import traceback
+            traceback.print_exc()
     
     def change_theme(self, theme_name: str):
         """Change UI theme"""

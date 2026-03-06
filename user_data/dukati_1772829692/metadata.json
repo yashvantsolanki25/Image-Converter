@@ -1,0 +1,36 @@
+{
+  "subject": "dukati",
+  "timestamp": 1772829692.4912944,
+  "query": "dukati",
+  "total_sources": 8,
+  "sources_by_type": {
+    "web": 5,
+    "wikipedia": 3
+  },
+  "official_sources": [
+    {
+      "title": "Ducati - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ducati",
+      "source": "web"
+    },
+    {
+      "title": "Ducati",
+      "url": "https://en.wikipedia.org/wiki/Ducati",
+      "source": "wikipedia"
+    },
+    {
+      "title": "Ducati Corse",
+      "url": "https://en.wikipedia.org/wiki/Ducati_Corse",
+      "source": "wikipedia"
+    },
+    {
+      "title": "Najbolji hrvatski tamburaši",
+      "url": "https://en.wikipedia.org/wiki/Najbolji_hrvatski_tamburaši",
+      "source": "wikipedia"
+    }
+  ],
+  "images_count": 1,
+  "audio_count": 1,
+  "storage_path": "user_data/dukati_1772829692",
+  "sif_files": []
+}

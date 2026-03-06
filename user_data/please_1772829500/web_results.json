@@ -1,0 +1,63 @@
+{
+  "query": "please",
+  "total": 8,
+  "results": [
+    {
+      "title": "Please Please Me",
+      "url": "https://en.wikipedia.org/wiki/Please_Please_Me",
+      "snippet": "<span class=\"searchmatch\">Please</span> <span class=\"searchmatch\">Please</span> Me is the debut studio album by English rock band the Beatles. Produced by George Martin, it was released in the United Kingdom on EMI&#039;s",
+      "source": "wikipedia",
+      "priority_score": 186.0
+    },
+    {
+      "title": "Please Please Please",
+      "url": "https://en.wikipedia.org/wiki/Please_Please_Please",
+      "snippet": "<span class=\"searchmatch\">Please</span> <span class=\"searchmatch\">Please</span> <span class=\"searchmatch\">Please</span> may refer to: <span class=\"searchmatch\">Please</span> <span class=\"searchmatch\">Please</span> <span class=\"searchmatch\">Please</span> (album), a 1958 album by James Brown &quot;<span class=\"searchmatch\">Please</span>, <span class=\"searchmatch\">Please</span>, <span class=\"searchmatch\">Please</span>&quot; (James Brown song) &quot;<span class=\"searchmatch\">Please</span> Please",
+      "source": "wikipedia",
+      "priority_score": 186.0
+    },
+    {
+      "title": "Please",
+      "url": "https://en.wikipedia.org/wiki/Please",
+      "snippet": "<span class=\"searchmatch\">Please</span> is a word used in the English language to indicate politeness and respect while making a request. Derived from shortening the phrase &quot;if you please&quot;",
+      "source": "wikipedia",
+      "priority_score": 181.8
+    },
+    {
+      "title": "PLEASE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/please",
+      "snippet": "PLEASE definition: 1. used to make a request more polite: 2. used to add force to a request or demand: 3. used…. Learn more.",
+      "source": "web",
+      "priority_score": 106.4
+    },
+    {
+      "title": "Please - definition of please by The Free Dictionary",
+      "url": "https://www.thefreedictionary.com/please",
+      "snippet": "Learn the meaning, pronunciation, and usage of the word please as a verb, adverb, and noun. Find synonyms, antonyms, idioms, and examples of please in different contexts and languages.",
+      "source": "web",
+      "priority_score": 56.4
+    },
+    {
+      "title": "PLEASE definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/please",
+      "snippet": "Learn the meaning, usage, and pronunciation of the word 'please' in British and American English. Find synonyms, idioms, and examples of 'please' in different contexts and sentences.",
+      "source": "web",
+      "priority_score": 54.2
+    },
+    {
+      "title": "Please Definition & Meaning | Britannica Dictionary",
+      "url": "https://www.britannica.com/dictionary/please",
+      "snippet": "PLEASE meaning: 1 : used to ask for something in a polite way; 2 : used to show that a request is serious or important",
+      "source": "web",
+      "priority_score": 45.8
+    },
+    {
+      "title": "PLEASE Definition & Meaning - Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/please",
+      "snippet": "The meaning of PLEASE is to afford or give pleasure or satisfaction. How to use please in a sentence.",
+      "source": "web",
+      "priority_score": 42.1
+    }
+  ],
+  "official_count": 3
+}

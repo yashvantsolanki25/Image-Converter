@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "path": "user_data/dukati_1772829692/images/image_0.png",
+    "source": "generated",
+    "url": "placeholder",
+    "analysis": {
+      "dominant_colors": [
+        {
+          "rgb": [
+            200,
+            50,
+            50
+          ],
+          "hex": "#c83232",
+          "percentage": 100.0
+        }
+      ],
+      "emotion": {
+        "primary": "passionate",
+        "secondary": [
+          "energetic",
+          "intense",
+          "bold"
+        ],
+        "intensity": 0.5882352941176471,
+        "valence": 0.7843137254901962,
+        "arousal": 0.5882352941176471
+      },
+      "mood": "dark_moody",
+      "category": "balanced/natural"
+    }
+  }
+]
