@@ -1,0 +1,31 @@
+{
+  "subject": "Ferrari",
+  "timestamp": 1772826709.378566,
+  "query": "Ferrari facts pictures photos",
+  "total_sources": 9,
+  "sources_by_type": {
+    "web": 5,
+    "wikipedia": 3,
+    "images": 1
+  },
+  "official_sources": [
+    {
+      "title": "Ferrari",
+      "url": "https://en.wikipedia.org/wiki/Ferrari",
+      "source": "wikipedia"
+    },
+    {
+      "title": "Scuderia Ferrari",
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "source": "wikipedia"
+    },
+    {
+      "title": "Ferrari 458",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "source": "wikipedia"
+    }
+  ],
+  "images_count": 1,
+  "audio_count": 1,
+  "storage_path": "user_data/Ferrari_1772826709"
+}

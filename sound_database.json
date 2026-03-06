@@ -1,0 +1,24 @@
+{
+  "vegetation": {
+    "type": "synthesized",
+    "description": "sound of vegetation",
+    "frequency_range": [
+      200,
+      2000
+    ],
+    "timbre": "neutral",
+    "rhythm": "steady",
+    "texture": "smooth"
+  },
+  "sky": {
+    "type": "synthesized",
+    "description": "sound of sky",
+    "frequency_range": [
+      200,
+      2000
+    ],
+    "timbre": "neutral",
+    "rhythm": "steady",
+    "texture": "smooth"
+  }
+}

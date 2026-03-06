@@ -1,0 +1,24 @@
+[
+  {
+    "index": 0,
+    "path": "user_data/Ferrari_1772826709/images/image_0.png",
+    "source": "generated",
+    "url": "placeholder",
+    "analysis": {
+      "dominant_colors": [
+        {
+          "rgb": [
+            255,
+            0,
+            0
+          ]
+        }
+      ],
+      "emotion": {
+        "primary": "excitement"
+      },
+      "mood": "energetic",
+      "category": "vehicle"
+    }
+  }
+]

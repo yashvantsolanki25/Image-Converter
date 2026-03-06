@@ -1,0 +1,54 @@
+PHYSICAL: RGB(131, 255, 0), Luminance: 188.9, Energy: 40.15
+PERCEPTUAL: green, moderate texture, horizontal_lines pattern
+EMOTIONAL: peaceful (intensity: 100%), valence: 0.50, arousal: 1.00
+SYMBOLIC: nature, growth, renewal
+CULTURAL: Western: nature, money, Eastern: fertility, harmony
+PSYCHOLOGICAL: heightened awareness, traits: introverted, calm
+PHILOSOPHICAL: Being-in-the-world, existence precedes essence
+SPIRITUAL: Solar Plexus (Manipura), vibration: 1242.6 Hz, consciousness: 11.0/10
+UNIVERSAL: The Eternal Pattern, As above, so below; as within, so without
+ESSENCE: the is-ness of what is
+
+PHYSICAL: RGB(131, 255, 0), Luminance: 188.9, Energy: 40.15
+PERCEPTUAL: green, moderate texture, horizontal_lines pattern
+EMOTIONAL: peaceful (intensity: 100%), valence: 0.50, arousal: 1.00
+SYMBOLIC: nature, growth, renewal
+CULTURAL: Western: nature, money, Eastern: fertility, harmony
+PSYCHOLOGICAL: heightened awareness, traits: introverted, calm
+PHILOSOPHICAL: Being-in-the-world, existence precedes essence
+SPIRITUAL: Solar Plexus (Manipura), vibration: 1242.6 Hz, consciousness: 11.0/10
+UNIVERSAL: The Eternal Pattern, As above, so below; as within, so without
+ESSENCE: the is-ness of what is
+
+PHYSICAL: RGB(0, 255, 252), Luminance: 178.4, Energy: 35.60
+PERCEPTUAL: cyan, smooth texture, horizontal_lines pattern
+EMOTIONAL: calm (intensity: 100%), valence: 0.20, arousal: 1.00
+SYMBOLIC: water, sky, clarity
+CULTURAL: Western: neutral, Eastern: balance
+PSYCHOLOGICAL: heightened awareness, traits: balanced
+PHILOSOPHICAL: Being-in-the-world, existence precedes essence
+SPIRITUAL: Throat Chakra (Vishuddha), vibration: 1478.0 Hz, consciousness: 11.0/10
+UNIVERSAL: The Eternal Pattern, As above, so below; as within, so without
+ESSENCE: the is-ness of what is
+
+PHYSICAL: RGB(126, 0, 255), Luminance: 66.7, Energy: 40.07
+PERCEPTUAL: purple, moderate texture, horizontal_lines pattern
+EMOTIONAL: mysterious (intensity: 100%), valence: 0.20, arousal: 1.00
+SYMBOLIC: royalty, mystery, spirituality
+CULTURAL: Western: neutral, Eastern: balance
+PSYCHOLOGICAL: heightened awareness, traits: balanced
+PHILOSOPHICAL: Being-in-the-world, existence precedes essence
+SPIRITUAL: Third Eye (Ajna), vibration: 1758.8 Hz, consciousness: 11.0/10
+UNIVERSAL: The Eternal Pattern, As above, so below; as within, so without
+ESSENCE: the is-ness of what is
+
+PHYSICAL: RGB(126, 0, 255), Luminance: 66.7, Energy: 40.07
+PERCEPTUAL: purple, moderate texture, horizontal_lines pattern
+EMOTIONAL: mysterious (intensity: 100%), valence: 0.20, arousal: 1.00
+SYMBOLIC: royalty, mystery, spirituality
+CULTURAL: Western: neutral, Eastern: balance
+PSYCHOLOGICAL: heightened awareness, traits: balanced
+PHILOSOPHICAL: Being-in-the-world, existence precedes essence
+SPIRITUAL: Third Eye (Ajna), vibration: 1758.8 Hz, consciousness: 11.0/10
+UNIVERSAL: The Eternal Pattern, As above, so below; as within, so without
+ESSENCE: the is-ness of what is

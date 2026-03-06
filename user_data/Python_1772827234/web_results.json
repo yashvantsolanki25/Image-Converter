@@ -1,0 +1,70 @@
+{
+  "query": "Python images photos pictures",
+  "total": 9,
+  "results": [
+    {
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "snippet": "<span class=\"searchmatch\">Python</span> is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation",
+      "source": "wikipedia",
+      "priority_score": 184.4
+    },
+    {
+      "title": "Monty Python",
+      "url": "https://en.wikipedia.org/wiki/Monty_Python",
+      "snippet": "Monty <span class=\"searchmatch\">Python</span>, also known as the <span class=\"searchmatch\">Pythons</span>, were a British comedy troupe formed in 1969 consisting of Graham Chapman, John Cleese, Terry Gilliam, Eric Idle",
+      "source": "wikipedia",
+      "priority_score": 184.0
+    },
+    {
+      "title": "Python",
+      "url": "https://en.wikipedia.org/wiki/Python",
+      "snippet": "Look up <span class=\"searchmatch\">Python</span> or <span class=\"searchmatch\">python</span> in Wiktionary, the free dictionary. <span class=\"searchmatch\">Python</span> may refer to: Pythonidae, a family of nonvenomous snakes found in Africa, Asia, and",
+      "source": "wikipedia",
+      "priority_score": 182.0
+    },
+    {
+      "title": "Working with Images in Python - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/python/working-images-python/",
+      "snippet": "PIL is the Python Imaging Library which provides the python interpreter with image editing capabilities. It was developed by Fredrik Lundh and several other contributors. Pillow is the friendly PIL fork and an easy to use library developed by Alex Clark and other contributors. We'll be working with Pillow. Installation: Linux: On linux terminal type the following: pip install Pillow ...",
+      "source": "web",
+      "priority_score": 114.0
+    },
+    {
+      "title": "135,010 Python Royalty-Free Images, Stock Photos & Pictures | Shutterstock",
+      "url": "https://www.shutterstock.com/search/python",
+      "snippet": "Find 135,010 Python stock images in HD and millions of other royalty-free stock photos, 3D objects, illustrations and vectors in the Shutterstock collection. Thousands of new, high-quality pictures added every day.",
+      "source": "web",
+      "priority_score": 60.0
+    },
+    {
+      "title": "Python Photos, Download The BEST Free Python Stock Photos & HD Images",
+      "url": "https://www.pexels.com/search/python/",
+      "snippet": "Download and use 3,000+ Python stock photos for free. Thousands of new images every day Completely Free to Use High-quality videos and images from Pexels",
+      "source": "web",
+      "priority_score": 59.3
+    },
+    {
+      "title": "550+ Python Programming Pictures | Download Free Images on Unsplash",
+      "url": "https://unsplash.com/s/photos/python-programming",
+      "snippet": "coding java programming data science python programming logo web development computer machine learning",
+      "source": "web",
+      "priority_score": 50.2
+    },
+    {
+      "title": "How to Save Images in Python",
+      "url": "https://pythonguides.com/python-save-an-image-to-file/",
+      "snippet": "Learn how to save images in Python using libraries like Pillow, OpenCV, and Matplotlib. I'll show you real-world methods to handle image files effectively.",
+      "source": "web",
+      "priority_score": 47.5
+    },
+    {
+      "title": "Python images",
+      "url": "https://www.google.com/search?q=Python&tbm=isch",
+      "snippet": "Image search results for Python",
+      "source": "images",
+      "priority_score": 27.1
+    }
+  ],
+  "official_count": 3
+}

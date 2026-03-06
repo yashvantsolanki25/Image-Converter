@@ -1,0 +1,70 @@
+{
+  "query": "Ferrari facts pictures photos",
+  "total": 9,
+  "results": [
+    {
+      "title": "Scuderia Ferrari",
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "snippet": "<span class=\"searchmatch\">Ferrari</span> S.p.A, currently competing as Scuderia <span class=\"searchmatch\">Ferrari</span> HP (/fəˈrɑːri/; Italian: [skudeˈriːa <span class=\"searchmatch\">ferˈraːri</span>]), is the racing division of luxury Italian auto",
+      "source": "wikipedia",
+      "priority_score": 184.0
+    },
+    {
+      "title": "Ferrari 458",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_458",
+      "snippet": "<span class=\"searchmatch\">Ferrari</span> 458 Italia at Goodwood Festival of Speed 2010 Problems playing this file? See media help. The <span class=\"searchmatch\">Ferrari</span> 458 Italia (Type F142) is an Italian mid-engine",
+      "source": "wikipedia",
+      "priority_score": 184.0
+    },
+    {
+      "title": "Ferrari",
+      "url": "https://en.wikipedia.org/wiki/Ferrari",
+      "snippet": "<span class=\"searchmatch\">Ferrari</span> S.p.A. (/fəˈrɑːri/; Italian: [<span class=\"searchmatch\">ferˈraːri</span>]) is an Italian luxury sports car manufacturer based in Maranello. Founded in 1939 by Enzo <span class=\"searchmatch\">Ferrari</span> (1898–1988)",
+      "source": "wikipedia",
+      "priority_score": 182.0
+    },
+    {
+      "title": "Ferrari photo gallery | 2169 high quality Ferrari pictures | CarsBase.com",
+      "url": "https://carsbase.com/photo/ferrari",
+      "snippet": "Ferrari photos CarsBase has a great collection of Ferrari car photos. 2169 HD Images of Ferrari autos include exterior, interior, spy pictures and new photos from motorshows.",
+      "source": "web",
+      "priority_score": 59.4
+    },
+    {
+      "title": "17,900+ Ferrari Stock Photos, Pictures & Royalty-Free Images - iStock ...",
+      "url": "https://www.istockphoto.com/photos/ferrari",
+      "snippet": "Search from 17,956 Ferrari stock photos, pictures and royalty-free images from iStock. Get iStock exclusive photos, illustrations, and more.",
+      "source": "web",
+      "priority_score": 56.0
+    },
+    {
+      "title": "FERRARI Models, Photos, Specs & Engines (1947-Present) - autoevolution",
+      "url": "https://www.autoevolution.com/ferrari/",
+      "snippet": "List of production and discontinued FERRARI models with full specs reference and photo galleries",
+      "source": "web",
+      "priority_score": 47.6
+    },
+    {
+      "title": "Ferrari Images & Photo Galleries",
+      "url": "https://www.supercars.net/blog/supercar-pictures-videos/car-image-galleries/ferrari-images-photo-galleries/",
+      "snippet": "Immerse yourself in the timeless beauty and iconic designs of Ferrari with cars like the 250 GTO, Enzo, F40, F50, LaFerrari and more. Thousands of model pictures.",
+      "source": "web",
+      "priority_score": 46.2
+    },
+    {
+      "title": "Scuderia Ferrari: photogalleries - Ferrari.com",
+      "url": "https://www.ferrari.com/en-EN/formula1/gallery",
+      "snippet": "Discover the images from Scuderia Ferrari: F1 races, historical moments, great events...",
+      "source": "web",
+      "priority_score": 38.8
+    },
+    {
+      "title": "Ferrari images",
+      "url": "https://www.google.com/search?q=Ferrari&tbm=isch",
+      "snippet": "Image search results for Ferrari",
+      "source": "images",
+      "priority_score": 27.2
+    }
+  ],
+  "official_count": 3
+}
