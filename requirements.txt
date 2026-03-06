@@ -1,2 +1,15 @@
-# Image processing library
+# Core libraries
 Pillow>=10.0.0
+numpy>=1.25.0
+scipy>=1.10.0  # For efficient image convolutions in hyper algorithms
+
+# GUI framework (Qt)
+PyQt6>=6.9.0
+
+# Machine learning (optional for now)
+torch>=2.1.0
+onnxruntime>=1.15.0
+
+# Web scraping and requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
